@@ -1,0 +1,22 @@
+{
+  "name": "ingenious-industries-catalog",
+  "version": "1.0.0",
+  "description": "Premium Streetwear Product Catalog Website for INGENIOUS INDUSTRIES",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "streetwear",
+    "catalog",
+    "fashion",
+    "sialkot"
+  ],
+  "author": "INGENIOUS INDUSTRIES",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^4.4.9"
+  }
+}

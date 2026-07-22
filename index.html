@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INGENIOUS INDUSTRIES | Streetwear Catalog</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/ingenious-logo.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <span>PREMIUM STREETWEAR CATALOG • MADE IN SIALKOT, PAKISTAN • GLOBALLY SOURCED</span>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <!-- Navigation Menu -->
+            <nav class="main-nav">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About Us</a></li>
+                    
+                    <!-- Center Logo in Menu Bar -->
+                    <li class="nav-center-logo" style="position: absolute; left: 50%; transform: translateX(-50%); flex: none;">
+                        <a href="#home" id="nav-logo" style="display: inline-block; padding: 0;">
+                            <img src="assets/ingenious-logo.png" onerror="this.onerror=null;this.src='assets/logo.jpg';" alt="INGENIOUS INDUSTRIES" style="height: 60px; width: auto;">
+                        </a>
+                    </li>
+                    
+                    <!-- Products Dropdown (WordPress Template Style Multi-Level Dropdown) -->
+                    <li class="dropdown">
+                        <a href="#products" class="nav-link" data-page="products">Products <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                        <ul class="dropdown-menu">
+                            <!-- T-shirts Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=t-shirts" class="dropdown-item">T-shirts <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=ts-boxy" class="nested-item">Boxy Fit</a></li>
+                                    <li><a href="#product-detail?id=ts-regular" class="nested-item">Regular Fit</a></li>
+                                    <li><a href="#product-detail?id=ts-washed" class="nested-item">Washed Look</a></li>
+                                    <li><a href="#product-detail?id=ts-raw" class="nested-item">Raw Hemed</a></li>
+                                    <li><a href="#product-detail?id=ts-allover" class="nested-item">Allover Print Tshirts</a></li>
+                                    <li><a href="#product-detail?id=ts-double" class="nested-item">Double Layer Shirts</a></li>
+                                </ul>
+                            </li>
+                            <!-- Hoodies Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=hoodies" class="dropdown-item">Hoodies <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=hd-oversized" class="nested-item">Oversized</a></li>
+                                    <li><a href="#product-detail?id=hd-boxy" class="nested-item">Boxy Fit</a></li>
+                                    <li><a href="#product-detail?id=hd-regular" class="nested-item">Regular Fit</a></li>
+                                    <li><a href="#product-detail?id=hd-raw" class="nested-item">Raw Hemed</a></li>
+                                    <li><a href="#product-detail?id=hd-distressed" class="nested-item">Hoodie with distressed patches</a></li>
+                                    <li><a href="#product-detail?id=hd-allover" class="nested-item">Allover Printed</a></li>
+                                    <li><a href="#product-detail?id=hd-doublecap" class="nested-item">Double Cap Hoodie</a></li>
+                                </ul>
+                            </li>
+                            <!-- Shorts Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=shorts" class="dropdown-item">Shorts <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=sh-baggy" class="nested-item">Baggy Shorts</a></li>
+                                    <li><a href="#product-detail?id=sh-fleece" class="nested-item">Regular Fleece Shorts</a></li>
+                                    <li><a href="#product-detail?id=sh-denim" class="nested-item">Denim Shorts</a></li>
+                                    <li><a href="#product-detail?id=sh-camo" class="nested-item">Cemo Print Shorts</a></li>
+                                    <li><a href="#product-detail?id=sh-rhinestones" class="nested-item">Shorts with Rhinestones</a></li>
+                                    <li><a href="#product-detail?id=sh-threequarter" class="nested-item">3/4 Shorts (Long Nikker)</a></li>
+                                    <li><a href="#product-detail?id=sh-patches" class="nested-item">Shorts with Patches</a></li>
+                                    <li><a href="#product-detail?id=sh-raw" class="nested-item">Raw Hemed Shorts</a></li>
+                                </ul>
+                            </li>
+                            <!-- Tracksuits Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=tracksuits" class="dropdown-item">Tracksuits <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=tr-rhinestones" class="nested-item">Ladies Tracksuits with Rhinestones</a></li>
+                                    <li><a href="#product-detail?id=tr-oversized" class="nested-item">Oversized Hoodie with Flare Pant</a></li>
+                                    <li><a href="#product-detail?id=tr-crophoodie" class="nested-item">Crop Hoodie with Flared Pant</a></li>
+                                    <li><a href="#product-detail?id=tr-hoodieshorts" class="nested-item">Hoodie with Shorts</a></li>
+                                    <li><a href="#product-detail?id=tr-allover" class="nested-item">Allover Printed Suits</a></li>
+                                    <li><a href="#product-detail?id=tr-sublimation" class="nested-item">Sublimation Tracksuits Distressed</a></li>
+                                </ul>
+                            </li>
+                            <!-- Sweatshirts Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=sweatshirts" class="dropdown-item">Sweatshirts <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=sw-boxy" class="nested-item">Boxy Fit</a></li>
+                                    <li><a href="#product-detail?id=sw-regular" class="nested-item">Regular Fit</a></li>
+                                    <li><a href="#product-detail?id=sw-washed" class="nested-item">Washed Look</a></li>
+                                    <li><a href="#product-detail?id=sw-raw" class="nested-item">Raw Hemed</a></li>
+                                    <li><a href="#product-detail?id=sw-allover" class="nested-item">Allover Print Sweatshirts</a></li>
+                                    <li><a href="#product-detail?id=sw-double" class="nested-item">Double Layer Sweatshirts</a></li>
+                                </ul>
+                            </li>
+                            <!-- Jackets Category -->
+                            <li class="nested-dropdown">
+                                <a href="#products?category=jackets" class="dropdown-item">Jackets <i class="fas fa-chevron-right nested-arrow"></i></a>
+                                <ul class="nested-menu">
+                                    <li><a href="#product-detail?id=jk-varsity" class="nested-item">Varsity Jacket</a></li>
+                                    <li><a href="#product-detail?id=jk-leather" class="nested-item">Jacket with Leather Sleeves</a></li>
+                                    <li><a href="#product-detail?id=jk-cropvarsity" class="nested-item">Crop Varsity Jackets</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Secondary Actions -->
+            <div class="header-actions">
+                <a href="#products" class="header-action-btn search-trigger"><i class="fas fa-search"></i></a>
+                <a href="#contact" class="header-cta">Get Quotation</a>
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer">
+        <div class="drawer-header">
+            <img src="assets/ingenious-logo.png" onerror="this.onerror=null;this.src='assets/logo.jpg';" alt="INGENIOUS INDUSTRIES" class="drawer-logo">
+            <button class="drawer-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="drawer-content">
+            <ul class="drawer-menu">
+                <li><a href="#home" class="drawer-link">Home</a></li>
+                <li><a href="#about" class="drawer-link">About Us</a></li>
+                <li class="drawer-dropdown-trigger">
+                    <span class="drawer-link">Products <i class="fas fa-chevron-down"></i></span>
+                    <ul class="drawer-submenu">
+                        <li><a href="#products?category=t-shirts" class="drawer-sublink">T-shirts</a></li>
+                        <li><a href="#products?category=hoodies" class="drawer-sublink">Hoodies</a></li>
+                        <li><a href="#products?category=shorts" class="drawer-sublink">Shorts</a></li>
+                        <li><a href="#products?category=tracksuits" class="drawer-sublink">Tracksuits</a></li>
+                        <li><a href="#products?category=sweatshirts" class="drawer-sublink">Sweatshirts</a></li>
+                        <li><a href="#products?category=jackets" class="drawer-sublink">Jackets</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact" class="drawer-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- App Content Wrapper (Dynamic Page rendering) -->
+    <main id="app-content">
+        <!-- Dynamic views will be loaded here by app.js -->
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Branding Info -->
+                <div class="footer-col brand-col">
+                    <img src="assets/ingenious-logo-white.png" onerror="this.onerror=null;this.src='assets/logo.jpg';" alt="INGENIOUS INDUSTRIES" class="footer-logo" id="footer-logo">
+                    <p class="brand-description">
+                        INGENIOUS INDUSTRIES is a premium streetwear manufacturer and catalog house based in Sialkot, Pakistan. We design and manufacture heavy-weight apparel utilizing modern washing, raw finishes, and premium distressed attributes.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/inge.niousind?igsh=MWE2Y3hiczdhZjJzZQ==" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1Ee9MjRiR5/"  target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Quick Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products?category=t-shirts">T-shirts</a></li>
+                        <li><a href="#products?category=hoodies">Hoodies</a></li>
+                        <li><a href="#products?category=shorts">Shorts</a></li>
+                        <li><a href="#products?category=tracksuits">Tracksuits & Sets</a></li>
+                        <li><a href="#products?category=sweatshirts">Sweatshirts</a></li>
+                        <li><a href="#products?category=jackets">Varsity Jackets</a></li>
+                    </ul>
+                </div>
+
+                <!-- Business Quick Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#about">Why Work With Us</a></li>
+                        <li><a href="#products">Product Catalog</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Location Info -->
+                <div class="footer-col contact-col">
+                    <h4 class="footer-heading">Inquiries</h4>
+                    <ul class="contact-info-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Sialkot, Punjab, Pakistan</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@ingeniousindustries.store">info@ingeniousindustries.store</a>
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/92329 733311" target="_blank">+92 329 733311</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Support</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 INGENIOUS INDUSTRIES. All Rights Reserved. Catalog Only (No Retail Checkout).</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
