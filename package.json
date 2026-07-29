@@ -16,7 +16,7 @@
   ],
   "author": "INGENIOUS INDUSTRIES",
   "license": "ISC",
-  "devDependencies": {
-    "vite": "^4.4.9"
+  "dependencies": {
+    "vite": "^4.5.14"
   }
 }
